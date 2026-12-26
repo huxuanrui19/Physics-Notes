@@ -1,0 +1,27 @@
+# macOS
+.DS_Store
+
+# Obsidian
+.obsidian/
+.trash/
+
+# Editors
+.vscode/
+.idea/
+
+# Temporary files
+*.tmp
+*.bak
+
+# Contest materials
+*.pdf
+*.in
+*.out
+*.ans
+
+# Private contest and class materials
+/09 Contests/
+/10 Class/
+
+# Local Obsidian index
+/Physics Index.md
