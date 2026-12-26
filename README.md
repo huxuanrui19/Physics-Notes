@@ -22,6 +22,10 @@ Each topic starts with a question to explore.
 | ⚪ | [Experiments · 物理实验](./07%20Experiments/) | 测单摆周期时，为什么要连续测量多个周期？ |
 | ⚪ | [Mathematical Methods · 数学方法](./08%20Mathematical%20Methods/) | 仅靠量纲分析能推导出单摆周期公式吗？ |
 
+## Mechanics · 力学笔记
+
+[极坐标运动学](./01%20Mechanics/Polar-Kinematics.md) → [转动参考系](./01%20Mechanics/Rotating-Frames.md) → [有心力与轨道](./01%20Mechanics/Central-Forces.md)
+
 ## 📝 Reading the notes · 阅读笔记
 
 Follow the links above on GitHub, or open this folder as an Obsidian vault.
