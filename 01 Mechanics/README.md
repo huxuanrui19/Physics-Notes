@@ -13,10 +13,10 @@
 3. [有心力与轨道 · Central Forces and Orbits](./Central-Forces.md)
    由角动量守恒推到有效势能与比耐方程，从初速度求远近心距。
 
-## 从整体到相对运动 · Relative Motion
+## 质心与相对运动 · Center of Mass and Relative Motion
 
-1. [质心系 · Center-of-Mass Frame](./Center-of-Mass.md)
-   用人船问题理解质心约束，从弹簧压缩与碰撞推到两体运动的约化质量。
+1. [质心与质心系 · Center of Mass and Center-of-Mass Frame](./Center-of-Mass.md)
+   由质量加权平均推出质心的性质，再推导质心运动定理、柯尼希定理及其二体特例。
 2. [巴普斯定理与质心 · Pappus–Guldinus Theorems](./Pappus.md)
    由球面和球体反求半圆弧与半圆板的质心，再算半圆板翻落的角速度。
 3. [两体约化质量的解题应用 · Reduced Mass](./Reduced-Mass.md)

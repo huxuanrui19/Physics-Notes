@@ -1,19 +1,36 @@
 # 两体约化质量的解题应用 · Reduced Mass
 
-一根轻弹簧连接两辆小车。把一端固定时，另一端振动的周期是 $2\pi\sqrt{m/k}$。现在把固定端松开，两辆车都能动，周期公式里的 $m$ 该换成什么？若再用恒力拉其中一辆车，弹簧最多能伸长多少？
+约化质量 $\mu$ 描述的是两物体相对运动的惯性。为什么两个质量越大，改变相对速度就越难？先看两者只受彼此作用力的情形。
 
-这类题先分清所求的量。弹簧伸长了多少、木块在木板上滑了多远、两颗星能否分离到无穷远，都只取决于**两者之间的相对运动**。
+## 1. 约化质量的定义与性质
 
-## 1. 把两条运动方程变成一条
-
-沿用[质心系](./Center-of-Mass.md)的记号，令
+取 $\mathbf r=\mathbf r_1-\mathbf r_2$，记 2 对 1 的力为 $\mathbf F$。由牛顿运动定律，
 
 $$
-M=m_1+m_2,\qquad \mu=\frac{m_1m_2}{M},\qquad
-\mathbf r=\mathbf r_1-\mathbf r_2,\qquad \mathbf u=\dot{\mathbf r}.
+\ddot{\mathbf r}=\frac{\mathbf F}{m_1}-\frac{-\mathbf F}{m_2}
+=\left(\frac1{m_1}+\frac1{m_2}\right)\mathbf F.
 $$
 
-记 $\mathbf F$ 为 2 对 1 的内力，$\mathbf f_1,\mathbf f_2$ 为两者各自所受的合外力。先分别写出
+若把相对运动写成 $\mathbf F=\mu\ddot{\mathbf r}$，系数就由下式唯一确定，
+
+$$
+\boxed{\frac1\mu=\frac1{m_1}+\frac1{m_2}},\qquad
+\mu=\frac{m_1m_2}{m_1+m_2}.
+$$
+
+交换两个物体，$\mathbf r$ 和 $\mathbf F$ 同时反向，$\mu$ 不变。设 $0<m_1\le m_2$，则
+
+$$
+\mu=\frac{m_1}{1+m_1/m_2},\qquad \frac{m_1}{2}\le\mu<m_1.
+$$
+
+两者等重时取下界。固定 $m_1$，让 $m_2$ 趋于无穷大，$\mu$ 趋近 $m_1$。这两个极限分别对应两端同样容易移动、另一端近似固定的情形。
+
+在[质心系](./Center-of-Mass.md)中，同一个系数还出现在动量和动能里。令 $\mathbf u=\dot{\mathbf r}$，则 $\mathbf p_1'=-\mathbf p_2'=\mu\mathbf u$，$K'=\mu u^2/2$。
+
+### 存在外力时
+
+记 $M=m_1+m_2$，$\mathbf f_1,\mathbf f_2$ 为两者各自所受的合外力。先分别写出
 
 $$
 m_1\mathbf a_1=\mathbf F+\mathbf f_1,\qquad
@@ -30,13 +47,9 @@ M\ddot{\mathbf R}&=\mathbf f_1+\mathbf f_2,\\
 \end{aligned}
 $$
 
-**为什么内力项只有一个 $\mathbf F$？** 两物体的加速度方向相反，内力对相对加速度的贡献是 $\mathbf F(1/m_1+1/m_2)$。乘上 $\mu$，括号正好约掉。
-
 - 两者只受相互作用，或外力单独产生的加速度相同，便有 $\mu\ddot{\mathbf r}=\mathbf F$。同一匀强重力场中的自由落体就是后一种情况。
 - 只给 1 施加外力 $\mathbf f$，相对方程中多出 $(m_2/M)\mathbf f$。即使质心在加速，仍能用约化质量。
 - 若力还依赖质心位置或速度，相对方程可能无法独立求解，需要联立质心方程。
-
-验算时可取两个极限。若 $m_2\gg m_1$，则 $\mu\approx m_1$，接近固定端情形。若 $m_1=m_2=m$，则 $\mu=m/2$，同样大小的内力产生的相对加速度是单个物体加速度的两倍。
 
 ## 2. 求时间用方程，求极值可用能量
 
