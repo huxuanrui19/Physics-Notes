@@ -24,7 +24,9 @@ Each topic starts with a question to explore.
 
 ## Mechanics · 力学笔记
 
-[极坐标运动学](./01%20Mechanics/Polar-Kinematics.md) → [转动参考系](./01%20Mechanics/Rotating-Frames.md) → [有心力与轨道](./01%20Mechanics/Central-Forces.md)
+[极坐标运动学](./01%20Mechanics/Polar-Kinematics.md) → [转动参考系](./01%20Mechanics/Rotating-Frames.md) → [有心力与轨道](./01%20Mechanics/Central-Forces.md) → [质心系](./01%20Mechanics/Center-of-Mass.md)
+
+质心专题延伸 · [巴普斯定理与质心](./01%20Mechanics/Pappus.md) · [两体约化质量的解题应用](./01%20Mechanics/Reduced-Mass.md)
 
 ## 📝 Reading the notes · 阅读笔记
 

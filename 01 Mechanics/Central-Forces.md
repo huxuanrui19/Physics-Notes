@@ -104,4 +104,4 @@ $$
 
 所以近心距为 $R$，远心距为 $3R$。用轨道方程验算，$p=3R/2$、$e=1/2$，代入 $\theta=0,\pi$ 恰好得到这两个半径。
 
-[力学目录](./README.md) · [极坐标运动学](./Polar-Kinematics.md) · [转动参考系](./Rotating-Frames.md)
+[力学目录](./README.md) · [极坐标运动学](./Polar-Kinematics.md) · [转动参考系](./Rotating-Frames.md) · [质心系](./Center-of-Mass.md)
